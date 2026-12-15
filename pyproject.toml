@@ -1,31 +1,26 @@
-[tool.poetry]
+[project]
 name = "algonauts_2025"
-version = "0.1.0"
-description = ""
-authors = ["Your Name <you@example.com>"]
+version = "1.0.0"
+description = "Replication code for 'Functional Connectivity Localizes a Distributed Supramodal Core for Naturalistic Viewing' (Fokin & Sherafati, 2025)"
 readme = "README.md"
-
-[tool.poetry.dependencies]
-python = "^3.10"
-pillow = ">=9.2.0,<11.0"
-transformers = "^4.49.0"
-pydub = "^0.25.1"
-markupsafe = "3.0.2"
-jinja2 = "3.1.5"
-torch = "^2.0.1"
-torchvision = "^0.15.2"
-numpy = "<2"
-tqdm = "^4.67.1"
-moviepy = "1.0.3"
-opencv-python = "^4.11.0.86"
-pandas = "^2.2.3"
-notebook = "^7.3.2"
-nilearn = "^0.11.1"
-h5py = "^3.13.0"
-ipywidgets = "^8.1.5"
-matplotlib = "^3.10.1"
-seaborn = "^0.13.2"
+requires-python = ">=3.10,<3.13"
+license = { text = "CC-BY-NC-4.0" }
+dependencies = [
+    "numpy>=1.26,<2",
+    "scipy>=1.11",
+    "scikit-learn>=1.3",
+    "torch>=2.0",
+    "h5py>=3.9",
+    "nibabel>=5.1",
+    "nilearn>=0.10.3",
+    "pandas>=2.0",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+]
 
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["algonauts_2025"]

@@ -175,3 +175,5 @@ data/
 .idea/
 .DS_Store
 .python-version
+results/
+*.pth
